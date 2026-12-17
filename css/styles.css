@@ -177,7 +177,12 @@ section {
     position: absolute;
     top: 227px;
     right: 0;
-    animation: liner 3s ease-in-out infinite;
+    overflow: hidden;
+}
+
+.main-image-liner img {
+    max-width: 100%;
+     animation: liner 3s ease-in-out infinite;
 }
 
 @keyframes liner {
@@ -190,10 +195,6 @@ section {
     100% {
         transform: translateY(0) rotate(-0.3deg);
     }
-}
-
-.main-image-liner img {
-    max-width: 100%;
 }
 
 .about {
