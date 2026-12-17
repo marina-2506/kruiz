@@ -182,7 +182,7 @@ section {
 
 .main-image-liner img {
     max-width: 100%;
-     animation: liner 3s ease-in-out infinite;
+    animation: liner 3s ease-in-out infinite;
 }
 
 @keyframes liner {
